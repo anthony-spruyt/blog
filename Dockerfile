@@ -1,4 +1,4 @@
-FROM ghcr.io/gohugoio/hugo:v0.171.2@sha256:bd355c16cf540a47177e25ec832ab7588dc0d322b724e64987e5bbd880ba49ae AS builder
+FROM ghcr.io/gohugoio/hugo:v0.172.0@sha256:768adeb250cd6eabadd54012cc7aaf9ab2d98fe9f9fd08c6976cd6a77a068e49 AS builder
 
 WORKDIR /project
 COPY --chown=hugo:hugo . .
