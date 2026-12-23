@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.3](https://github.com/anthony-spruyt/blog/compare/v1.6.2...v1.6.3) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update container image docker.io/joseluisq/static-web-server to v2.44.4 ([#78](https://github.com/anthony-spruyt/blog/issues/78)) ([25fb213](https://github.com/anthony-spruyt/blog/commit/25fb2132ec32cc263d82d7dd73cf0dc62f2ae23f))
+
 ## [1.6.2](https://github.com/anthony-spruyt/blog/compare/v1.6.1...v1.6.2) (2026-12-22)
 
 
