@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.6.2](https://github.com/anthony-spruyt/blog/compare/v1.6.1...v1.6.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update container image docker.io/joseluisq/static-web-server to v2.44.3 ([#62](https://github.com/anthony-spruyt/blog/issues/62)) ([bb1c6ce](https://github.com/anthony-spruyt/blog/commit/bb1c6cee3e144fa30a91335aa1c6ef8f29b8ef49))
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.170.0 ([#59](https://github.com/anthony-spruyt/blog/issues/59)) ([906c2a6](https://github.com/anthony-spruyt/blog/commit/906c2a6a455cf1053857a92cc4e4773d5d1385a5))
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.170.1 ([#64](https://github.com/anthony-spruyt/blog/issues/64)) ([8a83a9d](https://github.com/anthony-spruyt/blog/commit/8a83a9d8601124721c77527c9df18d0875cb7bb0))
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.171.0 ([#66](https://github.com/anthony-spruyt/blog/issues/66)) ([6f3acea](https://github.com/anthony-spruyt/blog/commit/6f3acead4a55e5693d2a17fbc34500dbef664b5a))
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.171.1 ([#68](https://github.com/anthony-spruyt/blog/issues/68)) ([e4ef7d8](https://github.com/anthony-spruyt/blog/commit/e4ef7d8de07185922d0c33267b9d21f1e42d1c04))
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.171.2 ([#70](https://github.com/anthony-spruyt/blog/issues/70)) ([000479c](https://github.com/anthony-spruyt/blog/commit/000479c8fcea6b0e42ae18f5b4a9c3779ae938b5))
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.172.0 ([#72](https://github.com/anthony-spruyt/blog/issues/72)) ([2c6895d](https://github.com/anthony-spruyt/blog/commit/2c6895d4cdf6409778230cf849a0d9ec383dcf0b))
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.172.1 ([#74](https://github.com/anthony-spruyt/blog/issues/74)) ([e54d425](https://github.com/anthony-spruyt/blog/commit/e54d425f120a91240982d955d21b4a3ce0e92bc5))
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.172.2 ([#76](https://github.com/anthony-spruyt/blog/issues/76)) ([9ceb079](https://github.com/anthony-spruyt/blog/commit/9ceb079934dba3cdd9932eebfa62e951457e4673))
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.172.3 ([#79](https://github.com/anthony-spruyt/blog/issues/79)) ([786d71d](https://github.com/anthony-spruyt/blog/commit/786d71d375bd28641217c095de42d3b291536c64))
+
 ## [1.6.1](https://github.com/anthony-spruyt/blog/compare/v1.6.0...v1.6.1) (2026-11-13)
 
 
