@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.4](https://github.com/anthony-spruyt/blog/compare/v1.6.3...v1.6.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.172.4 ([#85](https://github.com/anthony-spruyt/blog/issues/85)) ([673b069](https://github.com/anthony-spruyt/blog/commit/673b06911d20308863661729cdb3e38ae3c91f2a))
+
 ## [1.6.3](https://github.com/anthony-spruyt/blog/compare/v1.6.2...v1.6.3) (2026-12-23)
 
 
