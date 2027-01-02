@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.6.4](https://github.com/anthony-spruyt/blog/compare/v1.6.3...v1.6.4) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.172.4 ([#85](https://github.com/anthony-spruyt/blog/issues/85)) ([673b069](https://github.com/anthony-spruyt/blog/commit/673b06911d20308863661729cdb3e38ae3c91f2a))
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.173.0 ([#91](https://github.com/anthony-spruyt/blog/issues/91)) ([3b7f3f4](https://github.com/anthony-spruyt/blog/commit/3b7f3f4581fd31eb752a7bbf1859fef11cca1ab8))
+* **deps:** update container image ghcr.io/gohugoio/hugo to v0.173.1 ([#93](https://github.com/anthony-spruyt/blog/issues/93)) ([71b9795](https://github.com/anthony-spruyt/blog/commit/71b97954bc0fbb706dd2e47ee61ae1c526874e98))
+* **deps:** update github.com/adityatelange/hugo-papermod digest to 2ede2cd ([#89](https://github.com/anthony-spruyt/blog/issues/89)) ([45e4ea5](https://github.com/anthony-spruyt/blog/commit/45e4ea5932a61a35fd2dcc780c8306c78e1e3c81))
+
 ## [1.6.3](https://github.com/anthony-spruyt/blog/compare/v1.6.2...v1.6.3) (2026-12-23)
 
 
